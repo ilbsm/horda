@@ -1,4 +1,4 @@
-The HORDA cluster has in total 228 physical CPUs (348 virtual), 22 GPUs, 736 GB of RAM and around 45 TB of shared  storage space.
+The HORDA cluster has in total 424 CPU cores, 24 GPUs, 960 GB of RAM and around 60 TB of shared storage space.
 
 All Nodes including the Front Node (horda) run Ubuntu 22.04.2 LTS Linux
 
